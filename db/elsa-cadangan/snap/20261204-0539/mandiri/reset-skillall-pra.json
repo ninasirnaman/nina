@@ -1,0 +1,731 @@
+{
+"at": "2026-12-03T18:18:16Z",
+"sidik": {
+"ledger_len": 3,
+"ingatan_len": 2,
+"events_len": 24,
+"bukuCuan_len": 7
+},
+"manifest": {
+"db/elsa/toko.json": [
+3493327,
+"10e4ee84e1d7"
+],
+"db/elsa/riwayat_btc.json": [
+215181,
+"6f4e426fbd8f"
+],
+"db/elsa/dompet.json": [
+248993,
+"501f7b02555d"
+],
+"db/elsa/riwayat_jam.json": [
+592266,
+"300c9fd79303"
+],
+"db/elsa/riwayat_harian.json": [
+31769,
+"022c19a9417e"
+],
+"db/elsa/praduga.json": [
+291,
+"ea63b842761e"
+],
+"db/elsa/sumber_denyut.json": [
+6462,
+"37a00dcdf6f4"
+],
+"db/elsa/sumber_kotor.json": [
+2979,
+"abf3c32af1c4"
+],
+"db/elsa/dompet-hold.json": [
+41588,
+"22b0fc52a54c"
+],
+"db/elsa/pertumbuhan/neuron.json": [
+3116,
+"5b9991ee3aa7"
+],
+"db/elsa/pertumbuhan/riwayat.json": [
+685513,
+"c61bba7112fa"
+],
+"db/elsa/pertumbuhan/agi.json": [
+8647,
+"15d0bf176e6a"
+],
+"db/elsa/paus/predator.json": [
+28865,
+"6a79f8be30f2"
+],
+"db/elsa/paus/neuron.json": [
+119458,
+"2e1e6040660a"
+],
+"db/elsa/paus/ignisi.json": [
+17104,
+"db1e1deb1d2e"
+],
+"db/elsa/paus/tape.json": [
+289062,
+"f168079083e9"
+],
+"db/elsa/paus/dinding-senyap.json": [
+8631,
+"8e01bce21c21"
+],
+"db/elsa/paus/mawas.json": [
+2708,
+"f709c02a97e6"
+],
+"db/elsa/dompet-jantung/keputusan.json": [
+4521,
+"0c57f113814d"
+],
+"db/elsa/dompet-jantung/neuron.json": [
+403,
+"11f9fd0255ce"
+],
+"db/elsa/dompet-jantung/denyut.json": [
+559,
+"62c7443ad60c"
+],
+"db/elsa/dompet-jantung/jurnal.json": [
+195312,
+"6ac017430973"
+],
+"db/elsa/lintasan/neuron.json": [
+55317,
+"f21838f19fba"
+],
+"db/elsa/automata/inkarnasi.json": [
+187,
+"53d9055a864a"
+],
+"db/elsa/arena/perang.json": [
+2878,
+"33c833649adf"
+],
+"db/elsa/penjaga/boot.jsonl": [
+305343,
+"0da38b1fe7b8"
+],
+"db/elsa/mandat/diproses.jsonl": [
+1268,
+"20aff285f943"
+],
+"db/elsa/mandat/denyut.json": [
+180,
+"c76616978cdb"
+],
+"db/elsa/mandat/surat/PETA arah.txt": [
+565,
+"cad2184bd299"
+],
+"db/elsa/mandat/surat/uji-kotak-surat.md": [
+501,
+"e42905eb3a8f"
+],
+"db/elsa/mandat/surat/MANDAT-TUJUH-otak-gudang-2026-11-28.txt": [
+1802,
+"583e94017bd9"
+],
+"db/elsa/watchdog/log.jsonl": [
+753552,
+"f227034bf203"
+],
+"db/elsa/github/terakhir.json": [
+213,
+"431103acb433"
+],
+"db/elsa/persilangan/bus.json": [
+190440,
+"aec52145f27e"
+],
+"db/elsa/mandiri/pelindung-db.json": [
+152,
+"f450ef9217ff"
+],
+"db/elsa/mandiri/bukti-ops-1.png": [
+160538,
+"8bb55bd44c74"
+],
+"db/elsa/mandiri/anti-mati.jsonl": [
+298787,
+"61be737298a6"
+],
+"db/elsa/mandiri/reset-skillall-pasca.json": [
+259,
+"45c50322d9fe"
+],
+"db/elsa/mandiri/bukti-automata-2-masuk.png": [
+182760,
+"ed67ff14aae2"
+],
+"db/elsa/mandiri/bukti-radar-roso-2-penuh.png": [
+838757,
+"a8022855837a"
+],
+"db/elsa/mandiri/bukti-automata-5-uji-lulus.png": [
+150659,
+"666267f3aa7b"
+],
+"db/elsa/mandiri/bukti-gerbang-3-arena.png": [
+241120,
+"5cb126f7334e"
+],
+"db/elsa/mandiri/pantau-permenit.jsonl": [
+562219,
+"fb5102e3ae58"
+],
+"db/elsa/mandiri/bukti-gerbang-3-ditolak.png": [
+42382,
+"358af0d4f298"
+],
+"db/elsa/mandiri/bukti-bissbol-4-terkunci.png": [
+2093658,
+"1cbaaccc4348"
+],
+"db/elsa/mandiri/bukti-bissbol-1-lemparan.png": [
+247897,
+"3bfeb5121016"
+],
+"db/elsa/mandiri/bukti-wallstreet-kepala.png": [
+225854,
+"c382dbcacffb"
+],
+"db/elsa/mandiri/bukti-automata-6-penerus.png": [
+140141,
+"dde01439e1fe"
+],
+"db/elsa/mandiri/genome-cron.json": [
+4809,
+"fce8ecff3484"
+],
+"db/elsa/mandiri/bukti-automata-3-panel.png": [
+145329,
+"02bba3ded43e"
+],
+"db/elsa/mandiri/bukti-wallstreet-1.png": [
+209910,
+"9ea80cfe8edf"
+],
+"db/elsa/mandiri/bukti-dompet-sikap.png": [
+135163,
+"d0f558f3932e"
+],
+"db/elsa/mandiri/bissbol-test.json": [
+9885,
+"56f1c3b500ad"
+],
+"db/elsa/mandiri/nadi-prev.jsonl": [
+236021,
+"1dba6ec13f47"
+],
+"db/elsa/mandiri/nadi-prev.json": [
+191,
+"5bcb680dc9e9"
+],
+"db/elsa/mandiri/bukti-gerbang-2-kunci.png": [
+39422,
+"b8fd1e7a9bac"
+],
+"db/elsa/mandiri/jangkar-nafas.json": [
+68,
+"85ab2dad2077"
+],
+"db/elsa/mandiri/bukti-radar-roso-3-sumber.png": [
+138221,
+"8660534f2e30"
+],
+"db/elsa/mandiri/bukti-wallstreet-5.png": [
+142116,
+"e1aca4486498"
+],
+"db/elsa/mandiri/bukti-wallstreet-3.png": [
+285325,
+"1e664cf79296"
+],
+"db/elsa/mandiri/dompet-hold-penambang.log": [
+613875,
+"43e3fc13ee5e"
+],
+"db/elsa/mandiri/runtime.jsonl": [
+4619038,
+"10d8f6d6729b"
+],
+"db/elsa/mandiri/bukti-wallstreet-7.png": [
+299216,
+"f4f7e8773d1c"
+],
+"db/elsa/mandiri/bukti-mesin-arah-1.png": [
+237668,
+"cbb24251ad05"
+],
+"db/elsa/mandiri/bukti-wallstreet-sensor.png": [
+659091,
+"a594abc6bbb5"
+],
+"db/elsa/mandiri/penyelam-gagal.jsonl": [
+12319,
+"05fb81cca47e"
+],
+"db/elsa/mandiri/reset-skillall.json": [
+134,
+"58f2042ee586"
+],
+"db/elsa/mandiri/bukti-cadangan-1-peta.png": [
+132492,
+"1aa5fb4d2469"
+],
+"db/elsa/mandiri/bukti-mesin-arah-2.png": [
+319619,
+"b777ec256c13"
+],
+"db/elsa/mandiri/bukti-cadangan-2-wallstreet.png": [
+213020,
+"d7351c4a7ccf"
+],
+"db/elsa/mandiri/bukti-cadangan-4-modal.png": [
+136048,
+"9407d1f94b8c"
+],
+"db/elsa/mandiri/reset-skillall-pra.json": [
+5480,
+"a5531aea2040"
+],
+"db/elsa/mandiri/bukti-gerbang-1-tab-baru.png": [
+58184,
+"0065f3908c1d"
+],
+"db/elsa/mandiri/bukti-cadangan-5-radar-roso.png": [
+248443,
+"8808b367f8c8"
+],
+"db/elsa/mandiri/bukti-dalang-1-vonis-golongan.png": [
+324453,
+"e7945a59a31a"
+],
+"db/elsa/mandiri/bukti-dalang-2-senjata.png": [
+289683,
+"1aba1f0ca896"
+],
+"db/elsa/mandiri/bukti-automata-4-uji-mati.png": [
+144766,
+"c98ccd91a1db"
+],
+"db/elsa/mandiri/bukti-wallstreet-vonis.png": [
+286011,
+"d0065ef265c0"
+],
+"db/elsa/mandiri/bukti-ops-3.png": [
+167064,
+"2d71fc4dd041"
+],
+"db/elsa/mandiri/anti-mati-status.json": [
+101,
+"11a48b6fd04d"
+],
+"db/elsa/mandiri/praduga-parabolik.jsonl": [
+803414,
+"2bed0e20359e"
+],
+"db/elsa/mandiri/pantau-permenit-status.json": [
+395,
+"654696916133"
+],
+"db/elsa/mandiri/bukti-wallstreet-2.png": [
+321690,
+"565a05a2214d"
+],
+"db/elsa/mandiri/bukti-dalang-3-target.png": [
+201053,
+"7dc23d6e6d4e"
+],
+"db/elsa/mandiri/uji-kematian.jsonl": [
+3809,
+"7e9332fe0f97"
+],
+"db/elsa/mandiri/bukti-ops-2.png": [
+153554,
+"6bab0e8a5f08"
+],
+"db/elsa/mandiri/bukti-bissbol-3-final.png": [
+251996,
+"1f8a19fae858"
+],
+"db/elsa/mandiri/bukti-cadangan-3-paus.png": [
+149604,
+"7b5dda162a35"
+],
+"db/elsa/mandiri/praduga-parabolik.json": [
+1126,
+"aac2a98ada39"
+],
+"db/elsa/mandiri/bukti-automata-1-bertahan.png": [
+67591,
+"7edde93c9def"
+],
+"db/elsa/mandiri/denyut.json": [
+675,
+"f04698190a21"
+],
+"db/elsa/mandiri/bukti-rencana-tempur.png": [
+241111,
+"02de1b2ff6f9"
+],
+"db/elsa/mandiri/kejar-cuan.json": [
+8186,
+"ae3953cf4601"
+],
+"db/elsa/mandiri/pelindung-db.jsonl": [
+2426,
+"b7cdacc266b9"
+],
+"db/elsa/mandiri/bukti-radar-roso-2-korban.png": [
+241096,
+"5f9e675f51c7"
+],
+"db/elsa/mandiri/riwayat.jsonl": [
+93994,
+"abc26434c18e"
+],
+"db/elsa/mandiri/bukti-gerbang-4-masuk.png": [
+166778,
+"c32c8840cc07"
+],
+"db/elsa/mandiri/permenit-kematian.jsonl": [
+2081,
+"8e682b239e7e"
+],
+"db/elsa/mandiri/formulasi-pasar.json": [
+1516,
+"716be586373e"
+],
+"db/elsa/mandiri/kebangkitan.jsonl": [
+99,
+"3cc06ad01bfd"
+],
+"db/elsa/mandiri/skill-naik.jsonl": [
+278068,
+"67a6863fce66"
+],
+"db/elsa/mandiri/bukti-wallstreet-6.png": [
+148564,
+"d534a5d6e272"
+],
+"db/elsa/mandiri/bukti-wallstreet-4.png": [
+158812,
+"ea85b12f4bc4"
+],
+"db/elsa/mandiri/bukti-bissbol-2-babak.png": [
+155776,
+"1af03a4d0bf6"
+],
+"db/elsa/mandiri/bukti-radar-roso-1-kepala.png": [
+241237,
+"2672f05c5e83"
+],
+"db/elsa/mandiri/formulasi-pasar.md": [
+36854,
+"6e6553220a74"
+],
+"db/elsa/mandiri/reset-skillall.jsonl": [
+3045,
+"a8e45e7a691b"
+],
+"db/elsa/mandiri/bukti-wallstreet-neraca-garis.png": [
+156142,
+"bfac96935add"
+],
+"db/elsa/mandiri/aspek-pasar.log": [
+920,
+"9d0f8ba74867"
+],
+"db/elsa/mandiri/mandiri-agentic.jsonl": [
+11973,
+"3500a2ce63b0"
+],
+"db/elsa/mandiri/mandiri-agentic.json": [
+1101,
+"4880740c4540"
+],
+"db/elsa/mandiri/laporan.md": [
+1711,
+"351d63783327"
+],
+"db/elsa/mandiri/bukti-gerbang-1-decoy.png": [
+50094,
+"c18414776642"
+],
+"db/elsa/ujian-mandiri/riwayat.json": [
+799864,
+"af78ce12f72d"
+],
+"db/elsa/ujian-mandiri/denyut.json": [
+188,
+"37d423c87426"
+],
+"db/elsa/ujian-mandiri/luka.json": [
+38221,
+"4b5e9597d11a"
+],
+"db/elsa/ujian-mandiri/daftar.json": [
+30981,
+"5c31c8b78bdb"
+],
+"db/elsa/nadi-gudang/nadi-state.json": [
+2170,
+"ab0e935b5121"
+],
+"db/elsa/nadi-gudang/denyut.json": [
+2955900,
+"5e8e86e46a54"
+],
+"db/elsa/radar-roso/bukti-v4-siklus-2-tangga.png": [
+150039,
+"44f990242769"
+],
+"db/elsa/radar-roso/bukti-v4-siklus-atas.png": [
+254999,
+"973d29238cd5"
+],
+"db/elsa/radar-roso/episode.json": [
+67,
+"d8fa2ff069a9"
+],
+"db/elsa/radar-roso/dalang.lock": [
+3,
+"98964da49d0a"
+],
+"db/elsa/radar-roso/likuidasi-nadi.json": [
+1338,
+"22d7af864159"
+],
+"db/elsa/radar-roso/bukti-v4-siklus-0-kepala.png": [
+255030,
+"8218090aafe4"
+],
+"db/elsa/radar-roso/pid": [
+5,
+"f856dd25759a"
+],
+"db/elsa/radar-roso/likuidasi.lock": [
+5,
+"ef0d2c73269a"
+],
+"db/elsa/radar-roso/radar.lock": [
+5,
+"f856dd25759a"
+],
+"db/elsa/radar-roso/oi-deret.json": [
+23332,
+"8a27758324a3"
+],
+"db/elsa/radar-roso/template-v3.txt": [
+10424,
+"ac631e5ffe55"
+],
+"db/elsa/radar-roso/dompet-state.json": [
+831,
+"262300d1d0af"
+],
+"db/elsa/radar-roso/konfig.json": [
+1706,
+"b9c3f0dd2cea"
+],
+"db/elsa/radar-roso/pid-likuidasi": [
+5,
+"ef0d2c73269a"
+],
+"db/elsa/radar-roso/radar.json": [
+6436,
+"b05876a57200"
+],
+"db/elsa/radar-roso/bukti-v4-siklus-1-fase.png": [
+294353,
+"1684b93138ea"
+],
+"db/elsa/radar-roso/bukti-v4-siklus-3-sinyal.png": [
+138227,
+"73bc0f6d01a8"
+],
+"db/elsa/radar-roso/pid-dalang": [
+3,
+"98964da49d0a"
+],
+"db/elsa/radar-roso/kesan-terakhir.json": [
+40559,
+"125daba7a6f0"
+],
+"db/elsa/radar-roso/dalang.json": [
+10544,
+"79ef3c6729f5"
+],
+"db/elsa/ujian/neuron.json": [
+57755,
+"59486181f5f8"
+],
+"db/elsa/ujian/amigdala100.json": [
+3719,
+"fdc5ff2ecc22"
+],
+"db/elsa/ujian/soal_set.json": [
+9053,
+"4be824312f89"
+],
+"db/elsa/ujian/sesi.json": [
+171982,
+"3de789a59525"
+],
+"db/elsa/ujian/riwayat_ronde.json": [
+54498,
+"a3cf50791999"
+],
+"db/elsa/ujian/pelajaran.json": [
+250200,
+"5340a5169825"
+],
+"db/elsa/ujian/amigdala.json": [
+44695,
+"f384de50673f"
+],
+"db/elsa/ujian/hasil_terakhir.json": [
+87738,
+"f522d5354f26"
+],
+"db/elsa/modal-jiwa/ganas.json": [
+914,
+"2aa69e0a17b9"
+],
+"db/elsa/modal-jiwa/neuron.json": [
+51455,
+"b83a9ba538ea"
+],
+"db/elsa/otonomi/otonomi.json": [
+76759,
+"c91ed99a4260"
+],
+"db/elsa/paham/neuron.json": [
+20289,
+"65eb232c7f37"
+],
+"db/elsa/paham/aliran_vonis.json": [
+67137,
+"a0f0937b4e14"
+],
+"db/elsa/otak/makam.json": [
+87,
+"a36208bda789"
+],
+"db/elsa/wallstreet/cache-paus-live.json": [
+1167782,
+"374f44488203"
+],
+"db/elsa/wallstreet/narasi.json": [
+5734,
+"c9f4e55cdd9e"
+],
+"db/elsa/wallstreet/cache-gecko-tape.json": [
+10081,
+"64a039cada32"
+],
+"db/elsa/dev-sh/dev.pid": [
+6,
+"b55e0247b940"
+],
+"db/elsa/dev-sh/log.jsonl": [
+3089213,
+"70a2279b63cb"
+],
+"db/elsa/dev-sh/crash-terakhir.txt": [
+2619,
+"c136619b518c"
+],
+"db/elsa/kasus/bedah-praduga.md": [
+2012,
+"d611aeee7f55"
+],
+"db/elsa/kasus/kasus.json": [
+83544,
+"3656bc11840f"
+],
+"db/elsa/ketua/vonis.json": [
+10547,
+"c54d35cfe996"
+],
+"db/elsa/arah/naluri.json": [
+80408,
+"790a13dee58f"
+],
+"db/elsa/wasiat/kepatuhan.json": [
+267,
+"bc51e75200f2"
+],
+"db/elsa/wasiat/proses.json": [
+148,
+"f0ed0a6311f8"
+],
+"db/elsa/upgrade/neuron.json": [
+56167,
+"0425c19295a4"
+],
+"db/elsa/upgrade/duel.json": [
+10111,
+"20cb723fe5e0"
+],
+"db/elsa/upgrade/domino.json": [
+21725,
+"faf2a6270b6f"
+],
+"db/elsa/guru/berita.json": [
+7391,
+"ce0fe268dd01"
+],
+"db/elsa/guru/pemahaman.json": [
+999,
+"f875753b3601"
+],
+"db/elsa/aspek-pasar/pemodal.json": [
+2013,
+"78699a8ed7e0"
+],
+"db/elsa/aspek-pasar/rank.json": [
+302,
+"b8e377f81dae"
+],
+"db/elsa/aspek-pasar/events.json": [
+6701,
+"755ce781736e"
+],
+"db/elsa/aspek-pasar/track-record.jsonl": [
+1915,
+"0b1d8771fbd9"
+],
+"db/elsa/aspek-pasar/exchange-live.json": [
+2960,
+"e5cba09e0415"
+],
+"db/elsa/aspek-pasar/rank-track.jsonl": [
+361,
+"bd2113bdfc9d"
+],
+"db/elsa/bissbol/lemparan.json": [
+6662,
+"8d1e157f204d"
+],
+"db/elsa/bissbol/kesan-terakhir.json": [
+39549,
+"ef942514ffc3"
+],
+"db/elsa/briefing/riwayat.json": [
+237547,
+"21900154c12d"
+],
+"db/elsa/briefing/terkini.json": [
+4006,
+"c33ca03abb71"
+]
+}
+}

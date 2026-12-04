@@ -1,0 +1,367 @@
+{
+ "at": "2026-12-04T05:35:03.013Z",
+ "koin": "ELSA",
+ "organ": "radar-roso-v3-organ3",
+ "klaim": "MEKANIK DALANG — kita pelaku, bukan penonton. Likuidasi long menekan turun, likuidasi short menekan naik — kedua likuidasi itu yang kita atur.",
+ "f3": {
+  "jenisVonisSisi": "SHORT-UMPU-LIKUIDASI",
+  "skor": {
+   "korbanShort": 1,
+   "untungShort": 1,
+   "korbanLong": 0,
+   "untungLong": 0
+  },
+  "teknikJawab": "IKUTI-BERUANG-ASLI",
+  "bukti": [
+   "funding tipis vs rata (-0.001%) — short diciptakan TANPA biaya berat, tanda dipasang, bukan panik (FAKTA Gate funding history)",
+   "harga sudah jatuh deras 24j -10.33% — short untung lahir dari kejatuhan (FAKTA ticker)"
+  ],
+  "pembedaTeks": "short UMPU diciptakan saat dompet besar akumulasi spot (funding tipis, OI naik saat harga datar). short UNTUNG lahir saat harga sudah jatuh deras (funding dalam, panik). Nah, beda!"
+ },
+ "f5": {
+  "daftar": [
+   {
+    "nama": "FUNDING-TEKAN",
+    "kondisi": "funding kini di bawah rata 100 titik (short menumpuk murah)",
+    "ambang": "tipis +0.02% · dalam +0.10%",
+    "nilaiKini": "-0.001%",
+    "status": "DINGIN",
+    "arah": "NAIK"
+   },
+   {
+    "nama": "OI-BERAT",
+    "kondisi": "delta OI 12 jam melebihi ambang (posisi baru masuk)",
+    "ambang": "senjata 8% · terbakar 15%",
+    "nilaiKini": "+4.2%",
+    "status": "DINGIN",
+    "arah": "NAIK"
+   },
+   {
+    "nama": "LSR-PANCING",
+    "kondisi": "LSR akun ritel terlalu satu sisi (umpan terpasang)",
+    "ambang": "naik <0.85 · turun >1.5",
+    "nilaiKini": "1.1329",
+    "status": "DINGIN",
+    "arah": "NULL"
+   },
+   {
+    "nama": "SEROK-MAGNET",
+    "kondisi": "jarak ke magnet dominan menipis (sumbu dekat)",
+    "ambang": "senjata 3% · terbakar 0.5%",
+    "nilaiKini": "0.08400 (+1.54%)",
+    "status": "SENJATA",
+    "arah": "ATAS"
+   },
+   {
+    "nama": "SPOT-ABSORPSI",
+    "kondisi": "imbalance order book spot (penampung diam)",
+    "ambang": "naik >0.15 · turun <-0.15",
+    "nilaiKini": "0.087",
+    "status": "DINGIN",
+    "arah": "NULL"
+   }
+  ],
+  "pemicuTerbakar": [],
+  "pemicuTersenjata": [
+   "SEROK-MAGNET"
+  ],
+  "koinsidenTangga": 0,
+  "arahKoinsiden": "NULL"
+ },
+ "f4": {
+  "daftar": [
+   {
+    "siapa": "0xe261b366… (SablierLockup (vesting 69.3%))",
+    "alamat": "0xe261b366f231b12fcb58d6bbd71e57faee82431d",
+    "saldo": 693316543.6800001,
+    "pctSupply": 6.933165436800001,
+    "dariKapan": null,
+    "hargaBeli": null,
+    "jenisLabel": "PERKIRAAN",
+    "targetLepas": [
+     {
+      "k": null,
+      "harga": 0.084
+     },
+     {
+      "k": null,
+      "harga": 0.0845
+     },
+     {
+      "k": null,
+      "harga": 0.085
+     }
+    ],
+    "targetSerok": 0.084,
+    "statusPerilaku": "KOKOH"
+   },
+   {
+    "siapa": "0x4e19698c… (dompet-hold #3 (4.50%))",
+    "alamat": "0x4e19698c366f7dcd1cfad4d7f621b4d275bb1a6c",
+    "saldo": 59999999,
+    "pctSupply": 0.5999999899999999,
+    "dariKapan": null,
+    "hargaBeli": null,
+    "jenisLabel": "PERKIRAAN",
+    "targetLepas": [
+     {
+      "k": null,
+      "harga": 0.084
+     },
+     {
+      "k": null,
+      "harga": 0.0845
+     },
+     {
+      "k": null,
+      "harga": 0.085
+     }
+    ],
+    "targetSerok": 0.084,
+    "statusPerilaku": "KOKOH"
+   },
+   {
+    "siapa": "0x0da80086… (dompet-hold #2 (4.95%))",
+    "alamat": "0x0da800862633e6b10a295c16accde5b7f01bbdd8",
+    "saldo": 44775573.429249026,
+    "pctSupply": 0.44775573429249027,
+    "dariKapan": null,
+    "hargaBeli": null,
+    "jenisLabel": "PERKIRAAN",
+    "targetLepas": [
+     {
+      "k": null,
+      "harga": 0.084
+     },
+     {
+      "k": null,
+      "harga": 0.0845
+     },
+     {
+      "k": null,
+      "harga": 0.085
+     }
+    ],
+    "targetSerok": 0.084,
+    "statusPerilaku": "KOKOH"
+   },
+   {
+    "siapa": "0xc882b111… (dompet-hold #5 (2.27%))",
+    "alamat": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+    "saldo": 25103629.1500568,
+    "pctSupply": 0.251036291500568,
+    "dariKapan": null,
+    "hargaBeli": null,
+    "jenisLabel": "PERKIRAAN",
+    "targetLepas": [
+     {
+      "k": null,
+      "harga": 0.084
+     },
+     {
+      "k": null,
+      "harga": 0.0845
+     },
+     {
+      "k": null,
+      "harga": 0.085
+     }
+    ],
+    "targetSerok": 0.084,
+    "statusPerilaku": "KOKOH"
+   },
+   {
+    "siapa": "0x9d7440be… (dompet-hold #6 (1.79%))",
+    "alamat": "0x9d7440be4ada17bb1d4793fc6be15f618c5bff98",
+    "saldo": 16305713.766828937,
+    "pctSupply": 0.1630571376682894,
+    "dariKapan": null,
+    "hargaBeli": null,
+    "jenisLabel": "PERKIRAAN",
+    "targetLepas": [
+     {
+      "k": null,
+      "harga": 0.084
+     },
+     {
+      "k": null,
+      "harga": 0.0845
+     },
+     {
+      "k": null,
+      "harga": 0.085
+     }
+    ],
+    "targetSerok": 0.084,
+    "statusPerilaku": "KOKOH"
+   },
+   {
+    "siapa": "0xbaed383e… (dompet-hold #4 (2.32%))",
+    "alamat": "0xbaed383ede0e5d9d72430661f3285daa77e9439f",
+    "saldo": 10886093.368548414,
+    "pctSupply": 0.10886093368548415,
+    "dariKapan": null,
+    "hargaBeli": null,
+    "jenisLabel": "PERKIRAAN",
+    "targetLepas": [
+     {
+      "k": null,
+      "harga": 0.084
+     },
+     {
+      "k": null,
+      "harga": 0.0845
+     },
+     {
+      "k": null,
+      "harga": 0.085
+     }
+    ],
+    "targetSerok": 0.084,
+    "statusPerilaku": "KOKOH"
+   }
+  ],
+  "jenisTangga": "PERKIRAAN-JANGKAR-PSIKOLOGIS",
+  "jangkar": [
+   0.084,
+   0.0845,
+   0.085,
+   0.089,
+   0.09,
+   0.0915,
+   0.0995,
+   0.1
+  ],
+  "sumber": {
+   "nama": "9. Rantai Base (saldo & usia dompet)",
+   "status": "HIDUP",
+   "ms": 568,
+   "hasil": [
+    {
+     "alamat": "0xe261b366f231b12fcb58d6bbd71e57faee82431d",
+     "saldo": 693316543.6800001,
+     "status": "KOKOH"
+    },
+    {
+     "alamat": "0x0da800862633e6b10a295c16accde5b7f01bbdd8",
+     "saldo": 44775573.429249026,
+     "status": "KOKOH"
+    },
+    {
+     "alamat": "0x4e19698c366f7dcd1cfad4d7f621b4d275bb1a6c",
+     "saldo": 59999999,
+     "status": "KOKOH"
+    },
+    {
+     "alamat": "0xbaed383ede0e5d9d72430661f3285daa77e9439f",
+     "saldo": 10886093.368548414,
+     "status": "KOKOH"
+    },
+    {
+     "alamat": "0xc882b111a75c0c657fc507c04fbfcd2cc984f071",
+     "saldo": 25103629.1500568,
+     "status": "KOKOH"
+    },
+    {
+     "alamat": "0x9d7440be4ada17bb1d4793fc6be15f618c5bff98",
+     "saldo": 16305713.766828937,
+     "status": "KOKOH"
+    }
+   ],
+   "at": "2026-12-04T05:35:03.014Z"
+  },
+  "catatan": "usia dompet (dari kapan) NULL jujur — penggalian getLogs usia menyusul; harga beli dari konfig.avgBuy pemilik"
+ },
+ "vonis": {
+  "dorong": "CONDONG-BAWAH",
+  "teknik": "IKUTI-BERUANG-ASLI",
+  "alasan": "F1 CONDONG-BAWAH skor -1.8 (BBM 27, kepercayaan 50%) — funding +0.005% vs rata +0.006%, delta OI 12j +4.2%, LSR akun 1.13, imbalance 0.09; target serok 0.08400 (+1.54%) — niat sisi: SHORT-UMPU-LIKUIDASI",
+  "targetSerok": {
+   "arah": "ATAS",
+   "harga": 0.084,
+   "fuel": 0,
+   "dasar": "PERKIRAAN",
+   "jarakPct": 1.54
+  },
+  "kejujuran": [
+   "F1 dasar sumber: 5/7 term BUKTI — sisanya ASUMSI/CAMPURAN dilabel",
+   "bobot F1 (w1..w7) PERKIRAAN awal — di konfig.json, siap kalibrasi ulang pemilik",
+   "magnet PERKIRAAN jangkar (WS senyap) — diakui",
+   "F4 PERKIRAAN-JANGKAR-PSIKOLOGIS — harga beli rantai belum tergali penuh"
+  ]
+ },
+ "tahapan": {
+  "tahapKini": "MENYIAPKAN",
+  "tangga": [
+   {
+    "tahap": "MEREDAH",
+    "teks": "sumbu atas menyala — short orang sedang dibakar sebagai bensin naik",
+    "aktif": false,
+    "tandaHidup": false
+   },
+   {
+    "tahap": "MENARIK-PEMUAT",
+    "teks": "magnet atas tersentuh — muatan dilepas di klaster likuidasi",
+    "aktif": false,
+    "tandaHidup": false
+   },
+   {
+    "tahap": "SEROK",
+    "teks": "magnet bawah tersentuh dan dinding bid menampung — darah panik dipungut",
+    "aktif": false,
+    "tandaHidup": false
+   },
+   {
+    "tahap": "MENYIAPKAN",
+    "teks": "pemicu masih dingin — bahan bakar sedang disusun tanpa korek",
+    "aktif": false,
+    "tandaHidup": true
+   },
+   {
+    "tahap": "SELESAI",
+    "teks": "serok usai — harga kembali menapak POC, siklus disusun ulang dari dasar",
+    "aktif": false,
+    "tandaHidup": false
+   }
+  ],
+  "ruteNaik": "short orang dipasang -> jadikan korban -> akumulasi spot otomatis -> harga naik -> serok di magnet atas.",
+  "ruteTurun": "long orang ramai -> buat likuidasi long palsu -> harga ditekan -> serok di magnet bawah."
+ },
+ "aksiHariIni": "tahap MENYIAPKAN · arah ATAS · pemicu senjata 1 (koinsiden 0) | split 2 masuk @ zona 0.08025 — 0.08273 (FAKTA harga kini 0.08273) | target serok 0.08400 = +1.54% dari harga; fuel $0 | invalidasi di 0.07781 (menembus klaster lawan = tekanan menang) | ekspektasi terukur: BBM 27/100 · kepercayaan 50% — bila fuel tipis, sikap tunggu sebelum sumbu",
+ "kejujuranRadar": [
+  "satuan lsr_taker Gate ditebak (persen vs rasio) — dilabel CAMPURAN/PERKIRAAN",
+  "delta OI 12j dari rentang titik 1j pertama yang >= 12 jam — bisa mundur lebih tua",
+  "likuidasi USD 24j dari stats 1h terakhir (akumulasi interval) — bukan total harian murni",
+  "premium lintas venue pakai BingX mark vs Gate spot — MEXC hanya ditulis di sumber 8",
+  "dompet tua & harga beli rantai belum tergali sampai pemilik mengisi konfig.dompetTua — NULL jujur",
+  "sisi kejadian ditentukan dari harga vs mark (PERKIRAAN) — Gate tidak menandai sisi secara langsung",
+  "quanto_multiplier 10 — bila NULL, usd kejadian = size×price (PERKIRAAN)",
+  "klaster dibangun hanya dari kejadian yang tersiar WS; likuidasi besar lintas venue lain tak terlihat — NULL jujur",
+  "vonis selalu dijawab (DORONG/CONDONG) — tidak ada jawaban menggantung; yang lemah dilabel"
+ ],
+ "registri": {
+  "organ1": {
+   "nama": "radar-roso",
+   "siklus": "300s",
+   "pid": "/home/z/my-project/db/elsa/radar-roso/pid",
+   "pidHidup": true,
+   "output": "db/elsa/radar-roso/radar.json"
+  },
+  "organ2": {
+   "nama": "radar-roso-likuidasi",
+   "siklus": "60s",
+   "pid": "/home/z/my-project/db/elsa/radar-roso/pid-likuidasi",
+   "pidHidup": true,
+   "output": "db/elsa/radar-roso/likuidasi-nadi.json"
+  },
+  "organ3": {
+   "nama": "radar-roso-dalang",
+   "siklus": "300s",
+   "pid": "/home/z/my-project/db/elsa/radar-roso/pid-dalang",
+   "pidHidup": true,
+   "output": "db/elsa/radar-roso/dalang.json"
+  },
+  "api": "GET /api/radar-roso/elsa — gabungan organ di atas",
+  "tabUi": "page.tsx -> TabRadarRoso -> LAPISAN v3 (mesin arah, vonis agenda, tahapan + aksi, bakar-bahan, strip derivatif, deret OI + likuidasi, kejadian likuidasi + bukti agenda, penunggu serok, otak dalang, kejujuran radar)"
+ }
+}

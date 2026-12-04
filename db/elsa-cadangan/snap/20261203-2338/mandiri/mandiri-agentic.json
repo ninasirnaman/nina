@@ -1,0 +1,65 @@
+{
+ "at": "2026-12-03T23:24:00Z",
+ "detakKe": 1032,
+ "menitDianalisis": 1440,
+ "evaluasi": {
+  "flip_momentum_naik": {
+   "kejadian": 137,
+   "teruji": 78,
+   "rata_maju5m": 0.0563,
+   "putusan": "VALID"
+  },
+  "flip_momentum_turun": {
+   "kejadian": 53,
+   "teruji": 43,
+   "rata_maju5m": -0.0472,
+   "putusan": "VALID"
+  },
+  "tape_berat_jual": {
+   "kejadian": 31,
+   "teruji": 19,
+   "rata_maju5m": 0.0285,
+   "putusan": "LEMAH"
+  },
+  "tape_berat_beli": {
+   "kejadian": 23,
+   "teruji": 14,
+   "rata_maju5m": 0.1669,
+   "putusan": "VALID"
+  },
+  "funding_panas": {
+   "kejadian": 0,
+   "teruji": 0,
+   "rata_maju5m": null,
+   "putusan": "BELUM-CUKUP-BUKTI"
+  },
+  "volatilitas_ayun_pnl_gt5": {
+   "banding": 1428,
+   "kejadian": 10,
+   "rasio": 0.007
+  },
+  "jam_terbaik": [
+   {
+    "jam": "09",
+    "n": 6,
+    "rata_maju5m": 0.8379
+   }
+  ],
+  "jam_terburuk": [
+   {
+    "jam": "07",
+    "n": 56,
+    "rata_maju5m": -0.2349
+   }
+  ]
+ },
+ "rumusTerkonfirmasi": [
+  "momentum naik teruji 78x: rata maju-5m +0.056% — pertahankan sebagai sinyal naik",
+  "momentum turun teruji 43x: rata maju-5m -0.047% — pertahankan sebagai sinyal turun",
+  "tape beli berat teruji 14x: rata maju-5m +0.167% — pertahankan sebagai sinyal naik"
+ ],
+ "pelajaranLemah": [
+  "tape_berat_jual"
+ ],
+ "sumber": "pantau-permenit.jsonl (uji-maju 5 mnt, tanpa angka rekaan)"
+}
